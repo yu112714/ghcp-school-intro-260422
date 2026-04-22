@@ -1,0 +1,17 @@
+<svg viewBox="0 0 720 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="神山の山並みと校舎のイメージ">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d6f1ff"/>
+      <stop offset="100%" stop-color="#7fcdee"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="420" fill="url(#sky)"/>
+  <path d="M0 280L120 180L220 250L330 150L430 230L550 170L720 280V420H0Z" fill="#15628a" opacity="0.7"/>
+  <path d="M0 300L90 230L180 290L280 220L370 280L470 210L570 290L720 240V420H0Z" fill="#2ea3cc" opacity="0.75"/>
+  <rect x="250" y="205" width="220" height="145" rx="12" fill="#f0fbff"/>
+  <rect x="275" y="230" width="50" height="44" rx="6" fill="#7fcdee"/>
+  <rect x="338" y="230" width="50" height="44" rx="6" fill="#7fcdee"/>
+  <rect x="401" y="230" width="50" height="44" rx="6" fill="#7fcdee"/>
+  <rect x="346" y="285" width="28" height="65" rx="6" fill="#15628a"/>
+  <circle cx="620" cy="80" r="30" fill="#fff6e6"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="テクノロジーアイコン">
+  <rect width="120" height="120" rx="20" fill="#0a324a"/>
+  <rect x="28" y="28" width="64" height="64" rx="10" fill="#7fcdee"/>
+  <path d="M34 60H20M100 60H86M60 34V20M60 100V86M42 42L31 31M78 78L89 89M78 42L89 31M42 78L31 89" stroke="#f0fbff" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="60" cy="60" r="12" fill="#ff8a6b"/>
+</svg>

@@ -1,0 +1,489 @@
+:root {
+  --sea-50: #f0fbff;
+  --sea-100: #d6f1ff;
+  --sea-200: #b6e7fa;
+  --sea-300: #7fcdee;
+  --sea-500: #2ea3cc;
+  --sea-700: #15628a;
+  --sea-900: #0a324a;
+  --coral: #ff8a6b;
+  --sand: #fff6e6;
+  --ink: #0f2a3a;
+  --white: #ffffff;
+  --shadow: 0 14px 32px rgba(10, 50, 74, 0.16);
+  --header-height: 84px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html[data-motion="reduce"] {
+  scroll-behavior: auto;
+}
+
+body {
+  margin: 0;
+  font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+  color: var(--ink);
+  background: var(--sea-50);
+  line-height: 1.7;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: inherit;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--coral);
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--white);
+  color: var(--sea-900);
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.5rem;
+}
+
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+  z-index: 999;
+}
+
+.container {
+  width: min(1120px, 92%);
+  margin: 0 auto;
+}
+
+.section {
+  position: relative;
+  overflow: hidden;
+}
+
+.section-inner {
+  padding: 5.5rem 0 4.5rem;
+}
+
+.section h2 {
+  margin: 0;
+  font-family: "Zen Kaku Gothic New", sans-serif;
+  font-size: clamp(1.7rem, 3.2vw, 2.4rem);
+}
+
+.section p {
+  max-width: 72ch;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: rgba(240, 251, 255, 0.82);
+  backdrop-filter: blur(9px);
+  border-bottom: 1px solid rgba(46, 163, 204, 0.18);
+  transition: padding 0.25s ease, box-shadow 0.25s ease;
+}
+
+.site-header.scrolled {
+  box-shadow: 0 8px 18px rgba(10, 50, 74, 0.18);
+}
+
+.header-inner {
+  min-height: var(--header-height);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.brand {
+  text-decoration: none;
+  font-family: "Zen Kaku Gothic New", sans-serif;
+  font-size: clamp(0.96rem, 2vw, 1.1rem);
+  font-weight: 700;
+  color: var(--sea-900);
+}
+
+.global-nav ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  gap: 0.3rem;
+}
+
+.global-nav a {
+  display: inline-block;
+  padding: 0.45rem 0.8rem;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.global-nav a:hover {
+  background: rgba(46, 163, 204, 0.14);
+}
+
+.menu-toggle {
+  display: none;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  background: transparent;
+  border-radius: 0.5rem;
+  padding: 0.4rem;
+}
+
+.menu-toggle span {
+  display: block;
+  width: 28px;
+  height: 2px;
+  margin: 5px auto;
+  background: var(--sea-900);
+  transition: transform 0.2s ease;
+}
+
+.hero {
+  min-height: min(96vh, 860px);
+  background: linear-gradient(180deg, var(--sea-50), var(--sea-200));
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  padding: clamp(7rem, 14vw, 10rem) 0 7rem;
+}
+
+.eyebrow {
+  margin: 0;
+  font-size: 0.86rem;
+  letter-spacing: 0.04em;
+  color: var(--sea-700);
+}
+
+.hero h1 {
+  margin: 0.5rem 0 0;
+  font-family: "Zen Kaku Gothic New", sans-serif;
+  line-height: 1.25;
+  font-size: clamp(2rem, 5.3vw, 4.1rem);
+  max-width: 20ch;
+}
+
+.lead {
+  margin-top: 1.2rem;
+  font-size: clamp(1rem, 2.3vw, 1.2rem);
+  max-width: 62ch;
+}
+
+.cta-group {
+  margin-top: 1.8rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+.btn {
+  text-decoration: none;
+  font-weight: 700;
+  border-radius: 999px;
+  padding: 0.75rem 1.25rem;
+}
+
+.btn-primary {
+  background: var(--sea-500);
+  color: var(--white);
+}
+
+.btn-primary:hover {
+  background: #258fb4;
+}
+
+.btn-secondary {
+  background: var(--white);
+  color: var(--sea-900);
+  border: 1px solid rgba(10, 50, 74, 0.16);
+}
+
+.hero-background {
+  position: absolute;
+  inset: 0;
+}
+
+.wave {
+  position: absolute;
+  width: 220%;
+  max-width: none;
+  left: -40%;
+  bottom: -4%;
+  animation-name: wave;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+.wave-back {
+  opacity: 0.38;
+  animation-duration: 28s;
+  bottom: 8%;
+}
+
+.wave-mid {
+  opacity: 0.55;
+  animation-duration: 21s;
+  bottom: 3%;
+}
+
+.wave-front {
+  opacity: 0.75;
+  animation-duration: 15s;
+  bottom: -2%;
+}
+
+@keyframes wave {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-25%);
+  }
+}
+
+.section-divider {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+}
+
+.section-divider svg {
+  width: 100%;
+  height: 90px;
+  display: block;
+  fill: var(--sea-50);
+}
+
+.about {
+  background: var(--sea-50);
+}
+
+.about .section-divider svg {
+  fill: var(--sea-100);
+}
+
+.meta-list {
+  margin-top: 1.4rem;
+  display: grid;
+  gap: 0.7rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.meta-list div {
+  background: rgba(255, 255, 255, 0.74);
+  border: 1px solid rgba(46, 163, 204, 0.2);
+  border-radius: 1rem;
+  padding: 0.9rem 1rem;
+}
+
+.meta-list dt {
+  font-weight: 700;
+  color: var(--sea-700);
+}
+
+.meta-list dd {
+  margin: 0.2rem 0 0;
+}
+
+.learning {
+  background: linear-gradient(180deg, var(--sea-100), var(--sea-300));
+}
+
+.learning .section-divider svg {
+  fill: #50add2;
+}
+
+.card-grid {
+  margin-top: 1.8rem;
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.glass-card {
+  background:
+    linear-gradient(120deg, rgba(255, 255, 255, 0.7), rgba(255, 246, 230, 0.4)),
+    linear-gradient(180deg, rgba(46, 163, 204, 0.15), rgba(255, 255, 255, 0.04));
+  backdrop-filter: blur(8px);
+  border-radius: 1.2rem;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  box-shadow: var(--shadow);
+  padding: 1.2rem;
+}
+
+.glass-card img {
+  width: 64px;
+}
+
+.glass-card h3 {
+  margin: 0.9rem 0 0;
+  font-family: "Zen Kaku Gothic New", sans-serif;
+  font-size: 1.2rem;
+}
+
+.glass-card p {
+  margin: 0.4rem 0 0;
+}
+
+.campus {
+  background: linear-gradient(180deg, #50add2, var(--sea-500));
+  color: #f5fcff;
+}
+
+.campus .section-divider svg {
+  fill: var(--sea-700);
+}
+
+.campus-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 1.2rem;
+  align-items: start;
+}
+
+.map-wrap iframe {
+  width: 100%;
+  min-height: 320px;
+  border: 0;
+  border-radius: 1rem;
+  box-shadow: var(--shadow);
+}
+
+.map-note {
+  margin-top: 0.7rem;
+  font-size: 0.9rem;
+}
+
+.map-note a {
+  color: #e0f5ff;
+}
+
+.contact {
+  background: var(--sea-700);
+  color: #f5fcff;
+}
+
+.link-list {
+  margin: 1rem 0 0;
+  padding-left: 1.2rem;
+}
+
+.link-list a {
+  color: #d9f5ff;
+}
+
+.disclaimer {
+  margin-top: 1rem;
+  padding: 0.8rem 1rem;
+  border-radius: 0.9rem;
+  background: rgba(10, 50, 74, 0.42);
+}
+
+.site-footer {
+  background: var(--sea-900);
+  color: #d7ecf7;
+  padding: 1.4rem 0;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 900px) {
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .campus-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .map-wrap iframe {
+    min-height: 280px;
+  }
+}
+
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: inline-block;
+  }
+
+  .global-nav {
+    position: absolute;
+    right: 4%;
+    top: calc(100% + 8px);
+    background: rgba(255, 255, 255, 0.96);
+    border: 1px solid rgba(10, 50, 74, 0.14);
+    box-shadow: var(--shadow);
+    border-radius: 0.9rem;
+    padding: 0.4rem;
+    visibility: hidden;
+    opacity: 0;
+    transform: translateY(-10px);
+    transition: 0.2s ease;
+  }
+
+  .global-nav ul {
+    flex-direction: column;
+    gap: 0.1rem;
+    min-width: 200px;
+  }
+
+  .site-header.menu-open .global-nav {
+    visibility: visible;
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .meta-list {
+    grid-template-columns: 1fr;
+  }
+
+  .section-inner {
+    padding-top: 4.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-content {
+    padding-top: 6.8rem;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .wave {
+    animation: none !important;
+    transform: translateX(0) !important;
+  }
+}

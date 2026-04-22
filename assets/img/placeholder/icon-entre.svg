@@ -1,0 +1,7 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="起業家精神アイコン">
+  <rect width="120" height="120" rx="20" fill="#2ea3cc"/>
+  <path d="M60 20C74 34 79 49 79 62C79 75 70 86 60 95C50 86 41 75 41 62C41 49 46 34 60 20Z" fill="#f0fbff"/>
+  <circle cx="60" cy="61" r="9" fill="#15628a"/>
+  <path d="M34 96C40 83 51 74 60 74C69 74 80 83 86 96" stroke="#fff6e6" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="90" cy="28" r="10" fill="#ff8a6b"/>
+</svg>
