@@ -1,0 +1,9 @@
+<svg width="900" height="620" viewBox="0 0 900 620" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="寮生活画像のプレースホルダ">
+  <rect width="900" height="620" fill="#F5F1EA"/>
+  <rect x="120" y="130" width="660" height="360" rx="32" fill="#E7DDD0"/>
+  <path d="M180 420V240H330V420" stroke="#2F4A3A" stroke-width="14" fill="none"/>
+  <path d="M370 420V200H520V420" stroke="#2F4A3A" stroke-width="14" fill="none"/>
+  <path d="M560 420V260H710V420" stroke="#2F4A3A" stroke-width="14" fill="none"/>
+  <circle cx="710" cy="145" r="28" fill="#C97B4A"/>
+  <text x="88" y="96" font-family="sans-serif" font-size="36" fill="#2F4A3A">Dorm Placeholder</text>
+</svg>
